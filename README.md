@@ -2,37 +2,44 @@
 
 后端工程师，白天写代码晚上看球。这个主页攒了些自用观赛入口，定期核对清理。
 
-## 常备观赛入口（27 个）
+## 常备观赛入口（34 个）
 
 | 站点 | 特点 |
 |---|---|
-| [袋鼠直播](http://daishuzhiboa.cn/) | 手机端排版舒服 |
-| [55直播](http://55zhiboa.cn/) | 开球提醒好用 |
-| [新浪直播体育](http://xlsyty.cn/) | 加载速度快 |
-| [博球帝](http://boqiudi.cn/) | 回放按日期归档 |
-| [泉州新英体育](http://qzxyty.cn/) | 中超国足场次全 |
-| [青禾看球直播](http://qhkqzb.cn/) | 加载速度快 |
-| [王者体育](http://wangzhetiyua.cn/) | 解说版本全 |
-| [狼牙直播](http://langyazhibo.cn/) | 世界杯专题全 |
-| [乐虎直播](http://lehuzhiboa.cn/) | 赛程表规整 |
-| [006直播](http://006zhiboa.cn/) | 备用线路多 |
-| [蜂驰直播](http://fengchizhiboa.cn/) | 集锦更新快 |
-| [海星直播](http://haixingzhiboa.cn/) | 回放按日期归档 |
-| [快来体育直播](http://kuailaitiyuzhibo.cn/) | 世界杯专题全 |
-| [闪猫体育](http://shanmaotiyua.cn/) | 集锦更新快 |
-| [一代直播](http://yidaizhiboa.cn/) | 老牌入口广告少 |
-| [球皇体育](http://qiuhuangtiyu.cn/) | 加载速度快 |
-| [球探体育](http://qiutantiyuc.cn/) | 回放按日期归档 |
-| [欧冠魔方直播](http://ogmfzb.cn/) | NBA 分区全 |
-| [广东南方体育](http://gdnfty.cn/) | 凌晨档线路比较稳 |
-| [焦点直播](http://jiaodianzhiboa.cn/) | 老牌入口广告少 |
-| [手机新浪体育](http://sjxlty.cn/) | 世界杯专题全 |
-| [立兵五星体育](http://libingwuxingtiyu.cn/) | 解说版本全 |
-| [快鱼直播](http://kuaiyuzhiboa.cn/) | NBA 分区全 |
-| [青禾足球直播](http://qhzqzb.cn/) | 赛程表规整 |
-| [火力TV直播](http://huohutvzhibo.cn/) | 解说版本全 |
-| [51直播](http://51zhiboa.cn/) | CBA 晚间档稳 |
-| [黑8直播](http://hei8zhibo.cn/) | 赛程表规整 |
+| [绿茵直播吧](https://ijzgbmc.cn/) | 集锦更新快 |
+| [雨燕直播](http://yuyanzhibob.cn/) | 老牌入口广告少 |
+| [赛事直播网](https://sbdcoth.cn/) | CBA 晚间档稳 |
+| [赛事篮球网](https://zqgbdkk.com.cn/) | 回放按日期归档 |
+| [企鹅直播](http://qiezhibob.cn/) | NBA 分区全 |
+| [赛事直播网](https://hfxufad.cn/) | 加载速度快 |
+| [NBA直播站](https://mcxgqxu.com.cn/) | 数据面板直观 |
+| [硬木篮球直播](https://hucvctq.com.cn/) | CBA 晚间档稳 |
+| [硬木篮球直播](https://ezcfjas.com.cn/) | 回放按日期归档 |
+| [今日篮球直播](https://iwmnwto.com.cn/) | 老牌入口广告少 |
+| [绿茵直播吧](https://wssxnmr.cn/) | 比分页清爽 |
+| [今日足球直播](https://hbzgoye.cn/) | 高峰期不容易挤 |
+| [赛事直播网](https://gacwund.cn/) | 世界杯专题全 |
+| [绿茵直播吧](https://diecimq.cn/) | 集锦更新快 |
+| [足球直播看](https://xvoguia.cn/) | 开球提醒好用 |
+| [硬木篮球直播](https://vefbquq.com.cn/) | 凌晨档线路比较稳 |
+| [篮球直播巴士](https://qvqmgei.com.cn/) | 解说版本全 |
+| [篮球直播巴士](https://rhjevkk.com.cn/) | 中超国足场次全 |
+| [NBA直播站](https://hxfvhqp.com.cn/) | 手机端排版舒服 |
+| [今日篮球直播](https://eivwpns.com.cn/) | 数据面板直观 |
+| [篮球直播巴士](https://dtqofsj.com.cn/) | 比分页清爽 |
+| [足球直播看](https://upmctpz.cn/) | 解说版本全 |
+| [赛事篮球网](https://ahwiedm.com.cn/) | 老牌入口广告少 |
+| [NBA直播站](https://hmaicku.com.cn/) | 赛程表规整 |
+| [今日足球直播](https://ftdzxcx.cn/) | 高峰期不容易挤 |
+| [球场直播站](https://wkbwbut.cn/) | 中超国足场次全 |
+| [今日篮球直播](https://wdbjyvw.com.cn/) | 文字直播刷新及时 |
+| [赛事篮球网](https://ggmsiex.com.cn/) | 备用线路多 |
+| [硬木篮球直播](https://sesvqtz.com.cn/) | 比分页清爽 |
+| [今日足球直播](https://toagkvk.cn/) | 高峰期不容易挤 |
+| [球场直播站](https://opdtwbp.cn/) | 世界杯专题全 |
+| [足球直播看](https://ybezdqv.cn/) | 文字直播刷新及时 |
+| [球场直播站](https://ydfgswp.cn/) | 数据面板直观 |
+| [绿茵直播吧](https://smnutdk.cn/) | 凌晨档线路比较稳 |
 
 - 均为个人观赛记录，无商业合作；赛事内容版权均归原权利方。
-- 最近更新：2026-12-18
+- 最近更新：2026-12-20
